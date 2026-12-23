@@ -1,0 +1,8 @@
+genome,fasta
+Dmel,https://raw.githubusercontent.com/erikrikarddaniel/test-datasets/genomephylo/testdata/Dmel.fna.gz
+Dyak,https://raw.githubusercontent.com/erikrikarddaniel/test-datasets/genomephylo/testdata/Dyak.fna.gz
+Dana,https://raw.githubusercontent.com/erikrikarddaniel/test-datasets/genomephylo/testdata/Dana.fna.gz
+Dpse,https://raw.githubusercontent.com/erikrikarddaniel/test-datasets/genomephylo/testdata/Dpse.fna.gz
+Dvir,https://raw.githubusercontent.com/erikrikarddaniel/test-datasets/genomephylo/testdata/Dvir.fna.gz
+Dsim_poor,https://raw.githubusercontent.com/erikrikarddaniel/test-datasets/genomephylo/testdata/Dsim_poor.fna.gz
+Dgre_poor,https://raw.githubusercontent.com/erikrikarddaniel/test-datasets/genomephylo/testdata/Dgre_poor.fna.gz
