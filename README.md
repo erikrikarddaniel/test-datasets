@@ -19,6 +19,8 @@ genomephylo is not part of nf-core yet, so the samplesheets point at the `erikri
 | `Dgre_poor.fna.gz` | _D. greeni_        | GCA_018874515.1 | poor: contig N50 2.2 kb          | 14 / 3 / 3                      |
 
 The counts come from BUSCO 6.1.0 (genome mode, Miniprot) on these files with the lineage below.
+The counts above are from Miniprot.
+With MetaEuk, `Dsim_poor` gives 10 / 4 / 6 and `Dgre_poor` 13 / 1 / 6, and the good genomes are unchanged.
 Duplicated markers count as complete here: one in `Dvir` and one in `Dsim_poor`.
 
 The files are not whole genomes.
@@ -29,6 +31,9 @@ Each record is named `<sequence>_<start>_<end>` after its position in the origin
 `number_of_BUSCOs` in `dataset.cfg` is set to 20.
 The markers are a random sample of those that are complete, and span less than 5 kb, in the good genomes.
 Run BUSCO with `-l <unpacked directory> --offline`.
+
+`testdata/busco_mirror/` mimics the BUSCO download server: `file_versions.tsv` and the same tarball as `lineages/insecta_odb12.2026-05-22.tar.gz`.
+`busco --download insecta_odb12 --download_base_url <url of that directory>` fetches the 20-marker lineage from it.
 
 Expected topology from published _Drosophila_ phylogenies, not yet tested with this data:
 `(((((Dmel,Dsim_poor),Dyak),Dgre_poor),Dana),Dpse),Dvir`.
